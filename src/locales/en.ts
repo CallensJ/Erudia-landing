@@ -16,6 +16,19 @@ export const en = {
     menu: "Menu",
   },
 
+  // ── v1.4 announcement modal ────────────────────────────────────
+  announce: {
+    emoji: "🦉",
+    title: "Erudia is changing direction",
+    message:
+      "Erudia is built by a single person. To keep quality high, the app is becoming smaller: instead of twenty shallow categories, Erudia is refocusing on 5 carefully crafted ones, for a simple, 100% fun general-knowledge quiz. The price stays the same.",
+    launchLabel: "Launching on",
+    daysLabel: "days",
+    trial: "Still a 7-day free trial, no credit card required.",
+    ctaPrimary: "See what's new",
+    ctaSecondary: "Later",
+  },
+
   // ── Footer ───────────────────────────────────────────────────
   footer: {
     tagline: "The educational quiz kids love — and parents approve.",

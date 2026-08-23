@@ -16,6 +16,19 @@ export const fr = {
     menu: "Menu",
   },
 
+  // ── Modal d'annonce v1.4 ─────────────────────────────────────
+  announce: {
+    emoji: "🦉",
+    title: "Erudia change de direction",
+    message:
+      "Erudia est développé par une seule personne. Pour garder un niveau de qualité élevé, l'application devient plus petite : plutôt que vingt catégories superficielles, Erudia se recentre sur 5 catégories soignées, pour un quiz de culture générale simple et 100% plaisir. Le prix ne change pas.",
+    launchLabel: "Sortie prévue le",
+    daysLabel: "jours",
+    trial: "Toujours 7 jours d'essai gratuit, sans carte bancaire.",
+    ctaPrimary: "Voir les nouveautés",
+    ctaSecondary: "Plus tard",
+  },
+
   // ── Footer ───────────────────────────────────────────────────
   footer: {
     tagline:

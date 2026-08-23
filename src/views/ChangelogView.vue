@@ -1,4 +1,4 @@
-<!-- ChangelogView.vue — Historique des versions d'Erudia
+<!-- ChangelogView.vue : Historique des versions d'Erudia
      Mise à jour manuelle à chaque déploiement.
      Accessible depuis le menu de navigation et la modale "À propos" de l'app. -->
 <script setup lang="ts">
@@ -48,6 +48,75 @@ useBreadcrumbJsonLd({
       <!-- ── Liste des versions ── -->
       <div class="changelog__list">
 
+        <!-- ────────────── v1.4.0 (à venir) ────────────── -->
+        <article class="changelog__entry changelog__entry--upcoming">
+          <div class="changelog__version-badge changelog__version-badge--upcoming">
+            {{ locale === 'fr' ? 'v1.4, À venir' : 'v1.4, Coming soon' }}
+          </div>
+          <div class="changelog__date">
+            {{ locale === 'fr' ? 'Sortie prévue le 15 septembre 2026' : 'Expected release: September 15, 2026' }}
+          </div>
+
+          <p class="changelog__intro">
+            {{
+              locale === 'fr'
+                ? "Erudia est développé par une seule personne. Pour garder un niveau de qualité , la v1.4 recentre l'application : plutôt que vingt catégories superficielles, place à un quiz de culture générale simple et 100% plaisir. Le prix ne change pas."
+                : 'Erudia is built by a single person. To keep quality high, v1.4 refocuses the app: instead of twenty shallow categories, a simple, 100% fun general-knowledge quiz. The price stays the same.'
+            }}
+          </p>
+
+          <!-- Nouveautés -->
+          <section class="changelog__section">
+            <h2 class="changelog__section-title">
+              <span aria-hidden="true">🆕</span>
+              {{ locale === 'fr' ? 'Nouveautés' : 'New features' }}
+            </h2>
+            <ul class="changelog__items">
+              <li v-if="locale === 'fr'">5 catégories repensées : Histoire du Monde, Culture Générale, Sciences &amp; Nature, Dinosaures &amp; Préhistoire, Espace &amp; Astronomie, avec 200 questions par catégorie et par langue</li>
+              <li v-else>5 redesigned categories: World History, General Knowledge, Science &amp; Nature, Dinosaurs &amp; Prehistory, Space &amp; Astronomy, with 200 questions per category and per language</li>
+
+              <li v-if="locale === 'fr'">Parties raccourcies à 10 questions (au lieu de 20) pour des sessions plus rapides</li>
+              <li v-else>Games shortened to 10 questions (down from 20) for quicker sessions</li>
+
+              <li v-if="locale === 'fr'">Barre de temps visuelle pendant le quiz</li>
+              <li v-else>Visual timer bar during the quiz</li>
+
+              <li v-if="locale === 'fr'">Progression de difficulté automatique et bienveillante (Facile → Moyen → Difficile selon les scores)</li>
+              <li v-else>Automatic, gentle difficulty progression (Easy → Medium → Hard based on scores)</li>
+
+              <li v-if="locale === 'fr'">Langue des questions réglable indépendamment de la langue de l'interface, depuis le profil joueur</li>
+              <li v-else>Quiz language now adjustable independently from the interface language, from the player profile</li>
+
+              <li v-if="locale === 'fr'">Nouveau modèle tarifaire : 7 jours d'essai gratuit sans carte bancaire, prix inchangé ensuite</li>
+              <li v-else>New pricing model: 7-day free trial with no credit card required, same price afterwards</li>
+            </ul>
+          </section>
+
+          <!-- Ce qui disparaît -->
+          <section class="changelog__section">
+            <h2 class="changelog__section-title">
+              <span aria-hidden="true">➖</span>
+              {{ locale === 'fr' ? 'Ce qui disparaît' : "What's going away" }}
+            </h2>
+            <ul class="changelog__items">
+              <li v-if="locale === 'fr'">Les 15 autres catégories thématiques (Géographie, Mythologie, Mathématiques, Éducation civique, etc.)</li>
+              <li v-else>The 15 other themed categories (Geography, Mythology, Mathematics, Civics, etc.)</li>
+
+              <li v-if="locale === 'fr'">L'approche FLE/CECRL pour la version anglaise, les questions anglaises redeviennent du contenu de culture générale comme les autres</li>
+              <li v-else>The FLE/CEFR French-as-a-foreign-language approach for the English version, English questions become general-knowledge content like the rest</li>
+
+              <li v-if="locale === 'fr'">Le mode duel asynchrone et le multijoueur</li>
+              <li v-else>Asynchronous duel mode and multiplayer</li>
+
+              <li v-if="locale === 'fr'">Les objectifs journaliers, recommandations pédagogiques et rapports PDF par email</li>
+              <li v-else>Daily goals, pedagogical recommendations, and emailed PDF reports</li>
+
+              <li v-if="locale === 'fr'">Les statistiques détaillées avancées (graphiques de tendance), remplacées par un suivi plus simple</li>
+              <li v-else>Advanced detailed statistics (trend charts), replaced by simpler tracking</li>
+            </ul>
+          </section>
+        </article>
+
         <!-- ────────────── v1.3.2 ────────────── -->
         <article class="changelog__entry">
           <div class="changelog__version-badge">v1.3.2</div>
@@ -74,8 +143,8 @@ useBreadcrumbJsonLd({
               <li v-if="locale === 'fr'">Synchronisation multi-profils (premium) : tous les profils liés au compte parent sont désormais restaurés sur un nouvel appareil</li>
               <li v-else>Multi-profile sync (premium): all profiles linked to the parent account are now fully restored on a new device</li>
 
-              <li v-if="locale === 'fr'">Sécurité — Espace parent : accès aux paramètres restreint aux comptes authentifiés uniquement</li>
-              <li v-else>Security — Parent dashboard: settings access is now restricted to authenticated accounts only</li>
+              <li v-if="locale === 'fr'">Sécurité (espace parent) : accès aux paramètres restreint aux comptes authentifiés uniquement</li>
+              <li v-else>Security (parent dashboard): settings access is now restricted to authenticated accounts only</li>
 
               <li v-if="locale === 'fr'">Suppression d'un profil enfant : les données associées en base sont désormais supprimées automatiquement</li>
               <li v-else>Child profile deletion: associated database records are now automatically removed</li>
@@ -97,8 +166,8 @@ useBreadcrumbJsonLd({
               {{ locale === 'fr' ? 'Nouveautés' : 'New features' }}
             </h2>
             <ul class="changelog__items">
-              <li v-if="locale === 'fr'">Trophées : barre de progression vers le prochain badge dans chaque groupe (catégories, parties jouées, streak, collectionneurs) — avec métrique adaptée (parties jouées, scores parfaits, jours consécutifs)</li>
-              <li v-else>Trophies: progress bar toward the next badge in each group (categories, games played, streak, collectors) — with adapted metric (games played, perfect scores, consecutive days)</li>
+              <li v-if="locale === 'fr'">Trophées : barre de progression vers le prochain badge dans chaque groupe (catégories, parties jouées, streak, collectionneurs), avec métrique adaptée (parties jouées, scores parfaits, jours consécutifs)</li>
+              <li v-else>Trophies: progress bar toward the next badge in each group (categories, games played, streak, collectors), with adapted metric (games played, perfect scores, consecutive days)</li>
             </ul>
           </section>
 
@@ -141,8 +210,8 @@ useBreadcrumbJsonLd({
               {{ locale === 'fr' ? 'Nouveautés' : 'New features' }}
             </h2>
             <ul class="changelog__items">
-              <li v-if="locale === 'fr'">Thèmes de couleur Garçon (bleu) et Fille (rose) — toggle depuis le profil enfant</li>
-              <li v-else>Boy (blue) and Girl (pink) color themes — toggled from the child profile</li>
+              <li v-if="locale === 'fr'">Thèmes de couleur Garçon (bleu) et Fille (rose), toggle depuis le profil enfant</li>
+              <li v-else>Boy (blue) and Girl (pink) color themes, toggled from the child profile</li>
             </ul>
           </section>
 
@@ -153,8 +222,8 @@ useBreadcrumbJsonLd({
               {{ locale === 'fr' ? 'Améliorations' : 'Improvements' }}
             </h2>
             <ul class="changelog__items">
-              <li v-if="locale === 'fr'">Quiz : bouton "Suivant →" manuel après chaque réponse — avance automatique de secours à 4 s</li>
-              <li v-else>Quiz: manual "Next →" button after each answer — fallback auto-advance at 4 s</li>
+              <li v-if="locale === 'fr'">Quiz : bouton "Suivant →" manuel après chaque réponse, avance automatique de secours à 4 s</li>
+              <li v-else>Quiz: manual "Next →" button after each answer, fallback auto-advance at 4 s</li>
 
               <li v-if="locale === 'fr'">Accueil : catégories premium en accordéon (5 visibles, bouton "Voir plus")</li>
               <li v-else>Home: premium categories in an accordion (5 visible, "See more" button)</li>
@@ -195,8 +264,8 @@ useBreadcrumbJsonLd({
               <li v-if="locale === 'fr'">Espace parent : suppression d'un profil enfant possible même s'il est le seul</li>
               <li v-else>Parent dashboard: child profile deletion now allowed even for the last remaining profile</li>
 
-              <li v-if="locale === 'fr'">Objectifs de la semaine : les noms de catégories s'affichaient en clé brute (ex. stats.geographie) — corrigé</li>
-              <li v-else>Weekly goals: category names were displaying as raw keys (e.g. stats.geographie) — fixed</li>
+              <li v-if="locale === 'fr'">Objectifs de la semaine : les noms de catégories s'affichaient en clé brute (ex. stats.geographie), corrigé</li>
+              <li v-else>Weekly goals: category names were displaying as raw keys (e.g. stats.geographie), fixed</li>
 
               <li v-if="locale === 'fr'">Bouton "Jouer" dans les recommandations : rendu du bord arrondi corrigé</li>
               <li v-else>Recommendations "Play" button: border-radius rendering corrected</li>
@@ -204,8 +273,8 @@ useBreadcrumbJsonLd({
               <li v-if="locale === 'fr'">Barre latérale desktop : espacement augmenté entre "Accueil" et "Statistiques"</li>
               <li v-else>Desktop sidebar: increased spacing between "Home" and "Statistics" buttons</li>
 
-              <li v-if="locale === 'fr'">Espace parent — Profils enfants : mise en page de l'icône corbeille et du bouton "Ajouter" reconstruite</li>
-              <li v-else>Parent dashboard — Child profiles: trash icon and "Add" button layout rebuilt</li>
+              <li v-if="locale === 'fr'">Espace parent (profils enfants) : mise en page de l'icône corbeille et du bouton "Ajouter" reconstruite</li>
+              <li v-else>Parent dashboard (child profiles): trash icon and "Add" button layout rebuilt</li>
             </ul>
           </section>
         </article>
@@ -227,8 +296,8 @@ useBreadcrumbJsonLd({
               <li v-if="locale === 'fr'">Bouton pour quitter un quiz en cours (confirmation avant sortie)</li>
               <li v-else>Button to exit an ongoing quiz (confirmation before leaving)</li>
 
-              <li v-if="locale === 'fr'">Avancement automatique sur réponse incorrecte — le bouton "Suivant" disparaît</li>
-              <li v-else>Auto-advance on incorrect answer — the "Next" button is gone</li>
+              <li v-if="locale === 'fr'">Avancement automatique sur réponse incorrecte, le bouton "Suivant" disparaît</li>
+              <li v-else>Auto-advance on incorrect answer, the "Next" button is gone</li>
 
               <li v-if="locale === 'fr'">Boutons Statistiques et Accueil déplacés dans la barre latérale desktop</li>
               <li v-else>Statistics and Home buttons moved to the desktop sidebar</li>
@@ -336,8 +405,8 @@ useBreadcrumbJsonLd({
               <li v-if="locale === 'fr'">20 catégories de quiz (3 gratuites, 17 premium)</li>
               <li v-else>20 quiz categories (3 free, 17 premium)</li>
 
-              <li v-if="locale === 'fr'">Mode Premium via Stripe (1,99&nbsp;€/mois — 9,99&nbsp;€/6 mois)</li>
-              <li v-else>Premium mode via Stripe (€1.99/month — €9.99/6 months)</li>
+              <li v-if="locale === 'fr'">Mode Premium via Stripe (1,99&nbsp;€/mois ou 9,99&nbsp;€/6 mois)</li>
+              <li v-else>Premium mode via Stripe (€1.99/month or €9.99/6 months)</li>
 
               <li v-if="locale === 'fr'">Synchronisation cross-device pour les abonnés Premium</li>
               <li v-else>Cross-device sync for Premium subscribers</li>
@@ -368,8 +437,8 @@ useBreadcrumbJsonLd({
             <p class="changelog__empty">
               {{
                 locale === 'fr'
-                  ? 'Aucune pour v1.0.0 — première version.'
-                  : 'None for v1.0.0 — first release.'
+                  ? 'Aucune pour v1.0.0, première version.'
+                  : 'None for v1.0.0, first release.'
               }}
             </p>
           </section>
@@ -444,6 +513,12 @@ useBreadcrumbJsonLd({
     border-radius: var(--radius-full);
     padding: 4px 16px;
     margin-bottom: 6px;
+
+    &--upcoming {
+      color: white;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border-color: transparent;
+    }
   }
 
   &__date {
@@ -451,6 +526,18 @@ useBreadcrumbJsonLd({
     color: var(--color-text-light);
     font-weight: 600;
     margin-bottom: 24px;
+  }
+
+  &__intro {
+    font-size: 0.92rem;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+    margin: 0 0 24px;
+  }
+
+  &--upcoming {
+    border-color: rgba(102, 126, 234, 0.35);
+    box-shadow: 0 4px 24px rgba(102, 126, 234, 0.12);
   }
 
   // ── Sections (Nouveautés / Corrections) ──────────────────
@@ -487,7 +574,7 @@ useBreadcrumbJsonLd({
       line-height: 1.6;
 
       &::before {
-        content: '—';
+        content: '•';
         color: var(--color-primary);
         font-weight: 700;
         flex-shrink: 0;

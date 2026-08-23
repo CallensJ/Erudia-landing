@@ -5,6 +5,7 @@
 import AppHeader from '@/components/layout/AppHeader.vue'
 import AppFooter from '@/components/layout/AppFooter.vue'
 import ComingSoonModal from '@/components/ui/ComingSoonModal.vue'
+import AnnounceModal from '@/components/ui/AnnounceModal.vue'
 import CookieConsent from '@/components/ui/CookieConsent.vue'
 </script>
 
@@ -13,5 +14,6 @@ import CookieConsent from '@/components/ui/CookieConsent.vue'
   <RouterView />
   <AppFooter />
   <ComingSoonModal />
+  <AnnounceModal />
   <CookieConsent />
 </template>
