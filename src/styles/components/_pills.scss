@@ -10,18 +10,18 @@
   font-weight: 700;
 
   &--primary {
-    background: rgba(102, 126, 234, 0.12);
-    color: var(--color-primary);
+    background: rgba(244, 146, 107, 0.12);
+    color: var(--color-primary-dark);
   }
 
   &--accent {
-    background: rgba(255, 215, 0, 0.18);
-    color: #b8860b;
+    background: rgba(240, 149, 43, 0.18);
+    color: var(--color-accent-active);
   }
 
   &--success {
-    background: rgba(16, 185, 129, 0.12);
-    color: #059669;
+    background: rgba(27, 175, 122, 0.12);
+    color: #146c4a;
   }
 
   &--white {
