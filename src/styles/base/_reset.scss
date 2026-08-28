@@ -8,32 +8,44 @@
 }
 
 :root {
-  // Couleurs
-  --color-primary:        #667eea;
-  --color-primary-dark:   #764ba2;
-  --color-primary-light:  #8b9bef;
-  --color-secondary:      #4CAF50;
-  --color-accent:         #FFD700;
-  --color-accent-orange:  #FF9800;
-  --color-bg:             #ffffff;
-  --color-surface:        #F7F8FC;
-  --color-surface-dark:   #EDEEF5;
-  --color-text:           #1a1a2e;
-  --color-text-secondary: #4a4a6a;
-  --color-text-light:     #8888aa;
-  --color-success:        #10B981;
+  // Couleurs — palette v2 (identite-visuelle-v2.md), remap depuis palette-v2-landing.md §2
+  --color-primary:        #F4926B;
+  --color-primary-dark:   #EB6834;
+  --color-primary-light:  #F7AC8D;
+  --color-secondary:      #1BAF7A;
+  --color-accent:         #F0952B;
+  --color-accent-orange:  #EB6834;
+  --color-bg:             #FBF6EC;
+  --color-surface:        #FFFFFF;
+  --color-surface-dark:   #F0E9D8;
+  --color-text:           #3B362F;
+  --color-text-secondary: #8A8375;
+  --color-text-light:     #A9A290;
+  --color-success:        #1BAF7A;
   --color-error:          #EF4444;
+  --color-link:           #2A78D6;
+  --color-attention:      #F0952B;
+  --color-accent-active:  #D9772E;
+
+  // Couleurs des 5 catégories de quiz — identifiants visuels (icônes, sélection, graphiques)
+  --color-cat-histoire: #EDA100;
+  --color-cat-culture:  #EB6834;
+  --color-cat-sciences: #1BAF7A;
+  --color-cat-dino:     #4A3AA7;
+  --color-cat-espace:   #2A78D6;
 
   // Gradients
-  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-primary: linear-gradient(135deg, #F4926B 0%, #EB6834 100%);
   --gradient-hero:    linear-gradient(160deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
-  --gradient-accent:  linear-gradient(135deg, #FFD700, #FFA500);
+  --gradient-accent:  linear-gradient(135deg, #FFD79A, #FCA96F);
 
-  // Ombres
-  --shadow-sm:   0 2px 8px rgba(102, 126, 234, 0.10);
-  --shadow-md:   0 4px 20px rgba(102, 126, 234, 0.18);
-  --shadow-lg:   0 12px 40px rgba(102, 126, 234, 0.25);
-  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.07);
+  // Ombres — teintées brun/orange (claymorphism v2), jamais de noir pur
+  --shadow-sm:   0 2px 8px rgba(150, 120, 80, 0.12);
+  --shadow-md:   0 4px 20px rgba(150, 120, 80, 0.18);
+  --shadow-lg:   0 12px 40px rgba(150, 120, 80, 0.22);
+  --shadow-card: 0 4px 24px rgba(150, 120, 80, 0.10);
+  --shadow-clay:    inset 0 2px 3px rgba(255, 255, 255, 0.65), 0 10px 24px rgba(150, 120, 80, 0.16);
+  --shadow-clay-lg: inset 0 3px 4px rgba(255, 255, 255, 0.7), 0 22px 48px rgba(150, 120, 80, 0.2);
 
   // Border-radius
   --radius-sm:   8px;

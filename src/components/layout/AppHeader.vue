@@ -93,7 +93,18 @@ const mobileLinks = computed(() => [
             <div class="header__inner">
                 <!-- Logo -->
                 <RouterLink :to="localePath('/')" class="header__logo" @click="closeMenu">
-                    <div class="header__logo-icon">🦉</div>
+                    <div class="header__logo-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <ellipse cx="12" cy="13" rx="8" ry="7.5" fill="#FFFFFF"/>
+                            <path d="M6 8 L4 3 L8.5 6.5 Z" fill="#FFFFFF"/>
+                            <path d="M18 8 L20 3 L15.5 6.5 Z" fill="#FFFFFF"/>
+                            <circle cx="9" cy="13" r="2.1" fill="#3B362F"/>
+                            <circle cx="15" cy="13" r="2.1" fill="#3B362F"/>
+                            <circle cx="9" cy="12.4" r="0.6" fill="#FFFFFF"/>
+                            <circle cx="15" cy="12.4" r="0.6" fill="#FFFFFF"/>
+                            <path d="M11 16 L12 17.5 L13 16 Z" fill="#EB6834"/>
+                        </svg>
+                    </div>
                     <span>Erudia</span>
                 </RouterLink>
 
@@ -223,10 +234,8 @@ const mobileLinks = computed(() => [
     right: 0;
     z-index: 1000;
     height: var(--header-h);
-    background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border-bottom: 1px solid rgba(102, 126, 234, 0.1);
+    background: var(--color-bg);
+    border-bottom: 1px solid rgba(59, 54, 47, 0.06);
     transition: box-shadow var(--transition);
     // display:flex sur le header pour que .container hérite la hauteur complète
     display: flex;
@@ -255,22 +264,22 @@ const mobileLinks = computed(() => [
         display: flex;
         align-items: center;
         gap: 10px;
-        font-family: var(--font-display);
+        font-family: var(--font-body);
         font-weight: 800;
-        font-size: 1.4rem;
-        color: var(--color-primary-dark);
+        font-size: 1.3rem;
+        color: var(--color-text);
         text-decoration: none;
     }
 
     &__logo-icon {
-        width: 36px;
-        height: 36px;
-        background: var(--gradient-primary);
-        border-radius: 10px;
+        width: 38px;
+        height: 38px;
+        background: var(--gradient-accent);
+        border-radius: var(--radius-sm);
+        box-shadow: var(--shadow-clay);
         display: flex;
         align-items: center;
         justify-content: center;
-        font-size: 1.2rem;
         flex-shrink: 0;
     }
 
@@ -297,7 +306,7 @@ const mobileLinks = computed(() => [
         &:hover,
         &--active {
             color: var(--color-primary);
-            background: rgba(102, 126, 234, 0.08);
+            background: rgba(244, 146, 107, 0.08);
         }
     }
 
@@ -371,9 +380,9 @@ const mobileLinks = computed(() => [
         left: 50%;
         transform: translateX(-50%);
         background: white;
-        border: 1px solid rgba(102, 126, 234, 0.15);
+        border: 1px solid rgba(244, 146, 107, 0.15);
         border-radius: var(--radius-md);
-        box-shadow: 0 8px 32px rgba(102, 126, 234, 0.12);
+        box-shadow: 0 8px 32px rgba(244, 146, 107, 0.12);
         padding: 6px;
         min-width: 180px;
         z-index: 200;
@@ -405,7 +414,7 @@ const mobileLinks = computed(() => [
         &:hover,
         &--active {
             color: var(--color-primary);
-            background: rgba(102, 126, 234, 0.08);
+            background: rgba(244, 146, 107, 0.08);
         }
     }
 
