@@ -82,24 +82,25 @@ export const fr = {
       answerC: "Mars",
     },
     problem: {
-      pill: "Conçu pour le quotidien",
-      title: "Des situations que tout parent connaît",
+      pill: "Ce qu'Erudia change",
+      title:
+        "La plupart des écrans occupent un enfant. Erudia le fait réfléchir — sans qu'il s'en aperçoive.",
       subline:
-        "Erudia est né de ces petits moments du quotidien et de l'envie de les transformer en occasions d'apprendre.",
+        "Pas de flux infini, pas de récompense qui pousse à rester scotché, pas de publicité qui interrompt une partie. Juste 10 questions, une mascotte qui encourage, et l'envie de battre son propre score à la partie suivante.",
       item1Title: "En route, en vacances…",
-      item1Problem:
-        "Le trajet de 40 minutes la salle d'attente, autant de moments où l'on voudrait que l'apprentissage continue, naturellement.",
-      item1Solution:
-        "Erudia fonctionne sans connexion. Les contenus se téléchargent une fois, et c'est parti. Peu importe où se trouve votre enfant.",
+      item1Tension:
+        "Le trajet de 40 minutes, la salle d'attente… autant de moments où l'on voudrait que l'apprentissage continue, naturellement.",
+      item1Reveal:
+        "Erudia fonctionne sans connexion. Les contenus se téléchargent une fois, et c'est parti — peu importe où se trouve votre enfant.",
       item2Title: "Garder le goût d'apprendre",
-      item2Problem:
-        "Maintenir la curiosité d'un enfant, c'est délicat. Trop facile, il s'ennuie. Trop difficile, il décroche. Le bon équilibre change selon les jours.",
-      item2Solution:
-        "Trois niveaux de difficulté, des encouragements à chaque étape, et des défis quotidiens calibrés pour que chaque session se termine sur une victoire.",
+      item2Tension:
+        "Maintenir la curiosité d'un enfant, c'est délicat. Trop facile, il s'ennuie. Trop difficile, il décroche.",
+      item2Reveal:
+        "Trois niveaux de difficulté qui se débloquent à la performance, des encouragements à chaque étape, et des sessions courtes calibrées pour se terminer sur une victoire.",
       item3Title: "Savoir où en est son enfant",
-      item3Problem:
-        "On sent bien que notre enfant progresse, mais avoir une vision claire de ses points forts, de ce qu'il maîtrise vraiment, c'est souvent flou.",
-      item3Solution:
+      item3Tension:
+        "On sent bien que notre enfant progresse, mais avoir une vision claire de ses points forts, c'est souvent flou.",
+      item3Reveal:
         "Le tableau de bord parental d'Erudia donne une vue honnête et simple : scores par catégorie, régularité, badges obtenus.",
       closing:
         "Erudia a été pensé par des parents, pour des parents et surtout pour les enfants.",

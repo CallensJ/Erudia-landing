@@ -19,7 +19,7 @@ Welcome! Before taking any action, writing code, or modifying files, **you must 
   - Product summary, tech stack, architecture, sitemap, and how this repo relates to `quizzly` (the app) and `Erudia_docs` (the shared doc repo).
 
 * **`context/current-feature.md`**
-  - **Start here for active tasks**. The v1.4 content rewrite checklist (this repo's current milestone) and its definition of done.
+  - **Start here for active tasks**. The v1.4 content rewrite checklist (this repo's current milestone) and its definition of done. Its **`## Historique`** section at the bottom is the running, dated log of what's actually been completed and validated — read it first to know where things stand before assuming anything is still todo, and see the guideline below for keeping it current.
 
 * **`context/coding-standards.md`**
   - Vue 3 / TypeScript conventions, SCSS 7-1 architecture, i18n pattern, routing, and what verification actually exists in this repo (no test suite — be honest about that rather than assuming Jest/Cypress like `quizzly`).
@@ -38,5 +38,6 @@ Welcome! Before taking any action, writing code, or modifying files, **you must 
   - Functional behavior, responsive layout, basic accessibility, links/CTAs, SEO metadata (`useSeoHead`/`useJsonLd`), console errors, French content quality (and English once FR is validated — never translate a page that's still changing).
   - Run `npm run build` (`vue-tsc -b && vite build`) — this is the only automated check in this repo; there is no test suite (no `npm run test`, no ESLint/Prettier config) as of 2026-08-28, so don't claim tests passed when none exist.
 - **Git discipline**: never commit, push, merge, or delete a branch without Johan's explicit authorization. Use readable branch names (`content/...`, `fix/...`, `feature/...`, `seo/...`). Conventional, targeted commits — no AI signature or promotional mention.
+- **Log completed work in `current-feature.md`**: whenever a feature/section is finished and validated by Johan, (1) check off its line(s) in the `## Scope & Implementation Checklist` if one exists, and (2) add a dated entry under `## Historique` summarizing what was done, what was verified, and what's left on that section — so the next conversation can read this one file cold and know exactly where the project stands, instead of re-deriving it from chat history. Do this as part of finishing the work, not only when asked.
 - **When a requirement is ambiguous**: check `project-overview.md`, then `current-feature.md`, then the relevant `Erudia_docs/landing/` file, then inspect existing code — pick the most conservative interpretation and flag the ambiguity rather than guessing silently.
 - **Code review checklist** (this repo has real user input — contact form, newsletter signup via `api/contact.ts`/`api/newsletter.ts`): input validation, output escaping, rate limiting, no exposed secrets (`RESEND_API_KEY` etc.), no unnecessary client-heavy components, no expensive re-renders/animations, no broken links.

@@ -52,8 +52,11 @@ facilité) :
       l'utiliser comme argument Pricing/FAQ à part entière.
 
 ### 2. Home (`/`)
-- [ ] `HeroSection.vue` — nouveau titre/sous-titre (voir `copy-landing-v1.4.md` §2)
-- [ ] `ProblemSection.vue`, `PedagoSection.vue` — reformuler pour enchaîner sur le nouveau hero
+- [x] `HeroSection.vue` — nouveau titre/sous-titre (voir `copy-landing-v1.4.md` §2)
+- [x] `ProblemSection.vue` — section "Tension → révélation" (voir `copy-landing-v1.4.md` §3), migrée
+      au style clay v2
+- [ ] `PedagoSection.vue` — reformuler en section "Badges/Preuve" pour enchaîner sur
+      `ProblemSection.vue` (voir `copy-landing-v1.4.md` §4)
 - [ ] `FeaturesSection.vue` — corriger les chiffres obsolètes (5 catégories, 10 questions/partie)
 - [ ] `PricingTeaser.vue` — aligner sur le nouveau modèle Pricing (dépend du point 1)
 - [ ] `FaqMini.vue` — vérifier qu'elle ne reprend pas des questions périmées de `FaqContent.vue`
@@ -99,3 +102,50 @@ facilité) :
 3. [ ] `npm run build` (`vue-tsc -b && vite build`) passe sans erreur.
 4. [ ] Vérification manuelle : navigation FR/EN, CTA fonctionnels, pas d'erreur console, métadonnées
        SEO (`useSeoHead`) cohérentes par page.
+
+
+## Historique 
+<!--chaque fonctionnalite/section implementee et validee doit se trouver dans cette section afin d'avoir un etat en temps reel de l'evolution du projet.-->
+
+### 2026-08-28 — Home v2 : fondations + Hero
+
+Fait dans le cadre du chantier de refonte visuelle v2 (branche `develop`, distinct de ce chantier
+contenu v1.4 mais convergent sur cette section) :
+
+- Tokens couleur globaux remappés vers la palette v2 corail/crème (`src/styles/base/_reset.scss`,
+  `src/styles/abstracts/_variables.scss`) — propage automatiquement aux boutons/pills partagés et
+  aux modales globales sur tout le site.
+- `AppHeader.vue` reskinné (fond crème, logo SVG hibou, couleurs recalées) — IA de navigation
+  inchangée.
+- `HeroSection.vue` reconstruite selon le mockup "Erudia Home v2" (Claude Design) : nouveau
+  titre/sous-titre conformes à `copy-landing-v1.4.md` §2 (✅ coché ci-dessus), mascotte Nova
+  (placeholder vectoriel), mockup téléphone clair, badges flottants. Copy à jour dans `fr.ts` +
+  `en.ts` (brouillon EN, à ne pas considérer figé tant que le FR n'est pas validé page par page).
+- Incohérence de rayon entre boutons corrigée (`_buttons.scss`/`_pills.scss` : 14px uniforme,
+  fini la pilule héritée v1) — devient la référence sitewide.
+- Fiche "Anatomie des composants v2" ajoutée dans `../../Erudia_docs/shared/identite-visuelle-v2.md`
+  §10 (boutons, pills, cartes) pour éviter la dérive visuelle sur les sections suivantes.
+- Vérifié : `npm run build` OK, pas d'erreur console (Home + Pricing), pas de débordement
+  horizontal en mobile.
+- **Reste à faire sur Home v2** : ProblemSection (Tension/Révélation), PedagoSection
+  (Badges/Preuve), FeaturesSection (5 univers), PricingTeaser, FaqMini, CtaSection, AppFooter —
+  développement section par section, validation Johan avant chaque section suivante.
+
+### 2026-08-28 — Home v2 : ProblemSection (Tension → Révélation)
+
+- `ProblemSection.vue` reconstruite en section "Tension → révélation" conforme à
+  `copy-landing-v1.4.md` §3 : titre = phrase validée sur les écrans passifs vs Erudia, sous-ligne
+  = paragraphe de révélation associé (mentionne bien 10 questions, conforme v1.4). Les 3 cartes
+  constat/révélation existantes (offline, 3 niveaux de difficulté, dashboard parent) sont
+  conservées sur le fond, reformulées et débarrassées d'un petit bug de ponctuation.
+- Style migré v2 : fond crème continu avec le Hero (`--color-bg`, plus de bascule de fond zébrée
+  héritée v1), cartes claymorphism (blanc, `--radius-lg` 20px, `--shadow-clay`/`--shadow-clay-lg`
+  au survol), icônes dans des badges arrondis teintés au lieu du bloc rose `#fdf6f6`/`#c0392b` en
+  dur, titre en Nunito 900 (`--font-body`) aligné sur le H1 du Hero au lieu du Sora hérité v1.
+  Fiche "Cartes" figée dans `../../Erudia_docs/shared/identite-visuelle-v2.md` §10 (première carte
+  v2 codée sur ce repo).
+- Vérifié : `npm run build` OK, pas d'erreur console, pas de débordement horizontal en mobile
+  (375px), tokens confirmés en runtime (bg blanc, radius 20px, ombre clay).
+- **Validé par Johan** le 2026-08-28.
+- **Reste à faire sur Home v2** : PedagoSection (Badges/Preuve — prochaine étape), FeaturesSection
+  (5 univers), PricingTeaser, FaqMini, CtaSection, AppFooter.
